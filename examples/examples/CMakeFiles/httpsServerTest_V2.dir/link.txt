@@ -1,0 +1,1 @@
+/usr/bin/c++  -arch arm64 -Wl,-search_paths_first -Wl,-headerpad_max_install_names CMakeFiles/httpsServerTest_V2.dir/httpsServerTest_V2.cpp.o -o ../bin/httpsServerTest_V2.bin  ../libthreadcomponent_https_server_v2.a /opt/homebrew/Cellar/openssl@3/3.5.9/lib/libssl.dylib /opt/homebrew/Cellar/openssl@3/3.5.9/lib/libcrypto.dylib

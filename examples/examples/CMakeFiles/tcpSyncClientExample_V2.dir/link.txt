@@ -1,0 +1,1 @@
+/usr/bin/c++  -arch arm64 -Wl,-search_paths_first -Wl,-headerpad_max_install_names CMakeFiles/tcpSyncClientExample_V2.dir/tcpSyncClientExample_V2.cpp.o -o ../bin/tcpSyncClientExample_V2.bin

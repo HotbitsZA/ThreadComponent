@@ -22,6 +22,8 @@ This folder contains runnable sample programs for the supported ThreadComponent 
   - HTTP server example using `cHTTPServer`
 - `httpServerTest_V2.cpp`
   - HTTP server example using `cHTTPServer_V2`
+- `httpServerTest_V3.cpp`
+  - header-only cpp-httplib HTTP server example using `cHTTPServer_V3`
 - `httpsServerTest.cpp`
   - HTTPS server example using `cHTTPSServer`
 - `httpsServerTest_V2.cpp`

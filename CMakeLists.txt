@@ -67,6 +67,9 @@ target_link_libraries(threadcomponent_http_server PUBLIC threadcomponent_headers
 add_library(threadcomponent_http_server_v2 STATIC cHTTPServer_V2.cpp)
 target_link_libraries(threadcomponent_http_server_v2 PUBLIC threadcomponent_headers)
 
+add_library(threadcomponent_http_server_v3 INTERFACE)
+target_link_libraries(threadcomponent_http_server_v3 INTERFACE threadcomponent_headers)
+
 add_library(threadcomponent_https_server STATIC cHTTPSServer.cpp)
 target_link_libraries(
   threadcomponent_https_server

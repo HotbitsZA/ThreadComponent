@@ -28,6 +28,7 @@ add_threadcomponent_example("tcpSyncClientExample_V2" "tcpSyncClientExample_V2.c
 add_threadcomponent_http_example("httpClientExample" "httpClientExample.cpp" threadcomponent_http_client)
 add_threadcomponent_http_example("httpServerTest" "httpServerTest.cpp" threadcomponent_http_server)
 add_threadcomponent_http_example("httpServerTest_V2" "httpServerTest_V2.cpp" threadcomponent_http_server_v2)
+add_threadcomponent_http_example("httpServerTest_V3" "httpServerTest_V3.cpp" threadcomponent_http_server_v3)
 add_threadcomponent_https_example("httpsServerTest" "httpsServerTest.cpp" threadcomponent_https_server)
 add_threadcomponent_https_example("httpsServerTest_V2" "httpsServerTest_V2.cpp" threadcomponent_https_server_v2)
 

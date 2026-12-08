@@ -9,6 +9,7 @@ The current focus is the V2 API set:
 - `simple_container_V2` for thread-safe sequence-style buffering
 - `TCPClient_V2`, `TCPServer_V2`, and `cTCPSyncClient_V2` for TCP client/server use cases
 - `cHTTPServer_V2` and `cHTTPSServer_V2` for Simple-Web-Server based HTTP services
+- `cHTTPServer_V3` for a header-only cpp-httplib HTTP server using the worker lifecycle
 - `cHTTPClient` for outbound HTTP requests with libcurl
 - `cGenericGrpcWorker` and `cGrpcServerWorker` for asynchronous gRPC servers that inherit the cooperative worker lifecycle (`heartbeat`, graceful shutdown, restart support)
 
@@ -73,6 +74,7 @@ The curated examples built by CMake are:
 - `httpClientExample.bin`
 - `httpServerTest.bin`
 - `httpServerTest_V2.bin`
+- `httpServerTest_V3.bin`
 - `httpsServerTest.bin`
 - `httpsServerTest_V2.bin`
 
@@ -109,7 +111,7 @@ Examples are intentionally small and self-contained:
   - performs one synchronous TCP request/response exchange
 - `httpClientExample.bin`
   - sends an outbound HTTP request with `cHTTPClient`
-- `httpServerTest.bin` and `httpServerTest_V2.bin`
+- `httpServerTest.bin`, `httpServerTest_V2.bin`, and `httpServerTest_V3.bin`
   - start HTTP servers with `/health` and `/echo` routes
 - `httpsServerTest.bin` and `httpsServerTest_V2.bin`
   - start HTTPS servers with the bundled demo certificate
@@ -147,6 +149,8 @@ The `examples/README.md` file describes each example in a little more detail.
   - concrete `analytics.AnalyticsService` specialization of `cGenericGrpcWorker`
 - `cHTTPServer*.h/.cpp`
   - HTTP server wrappers
+- `cHTTPServer_V3.h`
+  - header-only cpp-httplib HTTP server wrapper built on `cBaseWorker_V2`
 - `cHTTPSServer*.h/.cpp`
   - HTTPS server wrappers
 - `examples/`
